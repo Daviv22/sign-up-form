@@ -1,0 +1,26 @@
+main {
+    display: flex;
+}
+
+.backgroundImage {
+    height: 100vh;
+}
+
+.right-text {
+    font-weight: bold;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    width: 200px;
+}
