@@ -7,7 +7,43 @@
    <title>Boilerplate HTML</title>
    </head>
 <body>
-   <p>Hello, World!</p>
+   <main>
+      <div class="left-side"></div>
+      <div class="right-side">
+         <p>This is not a real online service! You know you need something like this in your
+            life to help you realize your deepest dreams. Sign up now to get started.</p>
+
+         <p>You know you want to.</p>
+
+         <form>
+
+            <h2>Let's do this!</h2>
+
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" required>
+
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" required>
+
+            <label for="userEmail">Email</label>
+            <input type="email" id="userEmail" required>
+
+            <label for="userPhone">Phone number</label>
+            <input type="tel" id="userPhone">
+
+            <label for="userPassword">Password</label>
+            <input type="password" id="userPassword" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" required>
+         </form>
+
+         <div class="sign-panel">
+            <button type="submit">Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+         </div>
+      </div>
+   </main>
 <script src="./js/script.js"></script>
 </body>
 </html>
