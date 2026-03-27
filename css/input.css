@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: rgba(150, 150, 150, 0.05);
+}
+
+.input {
+    @apply w-3xs border border-gray-300 rounded-md
+}
