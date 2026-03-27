@@ -5,5 +5,5 @@
 }
 
 .input {
-    @apply w-3xs border border-gray-300 rounded-md shadow-inner
+    @apply w-3xs border border-gray-300 rounded-md shadow-inner pl-1
 }
