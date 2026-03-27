@@ -3,49 +3,62 @@
 <head>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="stylesheet" href="./css/style.css">
+   <link rel="stylesheet" href="./css/output.css">
    <title>Boilerplate HTML</title>
-   </head>
+</head>
 <body>
-   <main>
-      <div class="">
-         <img src="./assets/images/halie-west-background.jpg" alt="Imagem de fundo" class="">
+   <main class="flex h-screen overflow-hidden">
+      <div class="w-1/3">
+         <img src="./assets/images/halie-west-background.jpg" alt="Imagem de fundo" class="h-full w-full object-cover">
       </div>
-      <div class="">
-         <p class="">This is not a real online service! You know you need something like this in your
+      <div class="bg-background w-2/3">
+
+         <div class="pl-8 mt-9">
+            <p class="">This is not a real online service! You know you need something like this in your
             life to help you realize your deepest dreams. Sign up now to get started.</p>
 
-         <p class="">You know you want to.</p>
-
-         <div class="">
-            <h2>Let's do this!</h2>
+            <p class="">You know you want to.</p>
+         </div>
+         <div class="bg-white pl-8 p-10">
+            <h1 class="text-2xl font-bold mb-4">Let's do this!</h1>
             <form>
-               <div class="">
-                  <label for="firstName">First name</label>
-                  <input type="text" id="firstName" required>
+               <div class="grid grid-cols-1 md:grid-cols-[260px_260px] gap-x-12 gap-y-3">
 
-                  <label for="lastName">Last name</label>
-                  <input type="text" id="lastName" required>
+                  <div class="flex flex-col">
+                     <label for="firstName">First name</label>
+                     <input type="text" id="firstName" required class="input">
+                  </div>
 
-                  <label for="userEmail">Email</label>
-                  <input type="email" id="userEmail" required>
-               </div>
+                  <div class="flex flex-col">
+                     <label for="lastName">Last name</label>
+                     <input type="text" id="lastName" required class="input">
+                  </div>
 
-               <div class="">
-                  <label for="userPhone">Phone number</label>
-                  <input type="tel" id="userPhone">
+                  <div class="flex flex-col">
+                     <label for="userEmail">Email</label>
+                     <input type="email" id="userEmail" required class="input">
+                  </div>
 
-                  <label for="userPassword">Password</label>
-                  <input type="password" id="userPassword" required>
+                  <div class="flex flex-col">
+                     <label for="userPhone">Phone number</label>
+                     <input type="tel" id="userPhone" class="input">
+                  </div>
 
-                  <label for="confirmPassword">Confirm Password</label>
-                  <input type="password" id="confirmPassword" required>
+                  <div class="flex flex-col">
+                     <label for="userPassword">Password</label>
+                     <input type="password" id="userPassword" required class="input">
+                  </div>
+
+                  <div class="flex flex-col">
+                     <label for="confirmPassword">Confirm Password</label>
+                     <input type="password" id="confirmPassword" required class="input">
+                  </div>
                </div>
             </form>
          </div>
 
-         <div class="">
-            <button type="submit">Create Account</button>
+         <div class="pl-8 mt-10">
+            <button type="submit" class=" cursor-pointer text-white bg-green-800 hover:bg-green-900 p-2 w-48 border rounded-lg">Create Account</button>
             <p>Already have an account? <a href="#">Log in</a></p>
          </div>
       </div>
