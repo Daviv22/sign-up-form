@@ -1,7 +1,15 @@
 @import "tailwindcss";
 
+@font-face {
+    font-family: "OdinLogo";
+    src: url('../assets/fonts/Norsebold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 @theme {
     --color-background: rgba(150, 150, 150, 0.05);
+    --font-logo: "OdinLogo", sans-serif;
 }
 
 .input {
